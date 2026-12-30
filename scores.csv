@@ -1,0 +1,81 @@
+test,name,from,model,must_have_1,must_have_2,must_have_3,looks_real_0_to_2,score_of_5
+1,The cat and the glass,text,Seedance 2.6,1,1,1,2,5
+1,The cat and the glass,text,HappyWan,1,0,1,2,4
+1,The cat and the glass,text,Kling 4.5 Preview,1,0,1,0,2
+1,The cat and the glass,text,Muse Video 2,1,1,1,0,3
+1,The cat and the glass,text,MiniMax H3,1,0,1,2,4
+1,The cat and the glass,text,Grok Imagine 1.5,1,0,1,1,3
+1,The cat and the glass,text,Gemini Omni Flash 1.2,1,0,0,1,2
+1,The cat and the glass,text,LTX-2.5,0,0,1,1,2
+2,The three cups,text,Seedance 2.6,1,1,1,2,5
+2,The three cups,text,HappyWan,1,1,1,2,5
+2,The three cups,text,Kling 4.5 Preview,1,1,1,2,5
+2,The three cups,text,Muse Video 2,1,1,1,2,5
+2,The three cups,text,MiniMax H3,1,1,1,2,5
+2,The three cups,text,Grok Imagine 1.5,1,1,1,2,5
+2,The three cups,text,Gemini Omni Flash 1.2,1,1,1,2,5
+2,The three cups,text,LTX-2.5,0,1,0,0,1
+3,The kickflip,text,Seedance 2.6,1,1,1,1,4
+3,The kickflip,text,HappyWan,1,1,1,2,5
+3,The kickflip,text,Kling 4.5 Preview,1,1,1,1,4
+3,The kickflip,text,Muse Video 2,1,1,1,1,4
+3,The kickflip,text,MiniMax H3,1,1,1,2,5
+3,The kickflip,text,Grok Imagine 1.5,1,1,1,1,4
+3,The kickflip,text,Gemini Omni Flash 1.2,0,1,1,1,3
+3,The kickflip,text,LTX-2.5,1,1,1,0,3
+4,The shoelace,text,Seedance 2.6,1,1,1,1,4
+4,The shoelace,text,HappyWan,0,1,1,1,3
+4,The shoelace,text,Kling 4.5 Preview,1,1,1,2,5
+4,The shoelace,text,Muse Video 2,1,1,1,1,4
+4,The shoelace,text,MiniMax H3,1,1,1,1,4
+4,The shoelace,text,Grok Imagine 1.5,1,1,1,1,4
+4,The shoelace,text,Gemini Omni Flash 1.2,0,1,1,1,3
+4,The shoelace,text,LTX-2.5,0,1,1,0,2
+5,The judo throw,text,Seedance 2.6,1,1,1,1,4
+5,The judo throw,text,HappyWan,1,1,1,2,5
+5,The judo throw,text,Kling 4.5 Preview,1,0,1,1,3
+5,The judo throw,text,Muse Video 2,1,1,1,1,4
+5,The judo throw,text,MiniMax H3,1,0,1,1,3
+5,The judo throw,text,Grok Imagine 1.5,1,0,1,1,3
+5,The judo throw,text,Gemini Omni Flash 1.2,1,0,1,1,3
+5,The judo throw,text,LTX-2.5,1,0,1,1,3
+6,Two people talking,picture,Seedance 2.6,1,1,1,2,5
+6,Two people talking,picture,HappyWan,1,1,1,1,4
+6,Two people talking,picture,Kling 4.5 Preview,1,1,1,1,4
+6,Two people talking,picture,Muse Video 2,1,1,1,1,4
+6,Two people talking,picture,MiniMax H3,1,1,1,2,5
+6,Two people talking,picture,Grok Imagine 1.5,1,1,1,2,5
+6,Two people talking,picture,Gemini Omni Flash 1.2,1,1,1,2,5
+6,Two people talking,picture,LTX-2.5,1,1,1,1,4
+7,An old photo,picture,Seedance 2.6,1,1,1,2,5
+7,An old photo,picture,HappyWan,1,1,1,2,5
+7,An old photo,picture,Kling 4.5 Preview,1,1,1,2,5
+7,An old photo,picture,Muse Video 2,1,1,1,1,4
+7,An old photo,picture,MiniMax H3,1,1,1,2,5
+7,An old photo,picture,Grok Imagine 1.5,1,0,1,1,3
+7,An old photo,picture,Gemini Omni Flash 1.2,1,1,1,2,5
+7,An old photo,picture,LTX-2.5,1,0,1,1,3
+8,The label,picture,Seedance 2.6,1,1,1,2,5
+8,The label,picture,HappyWan,1,1,1,2,5
+8,The label,picture,Kling 4.5 Preview,1,1,1,2,5
+8,The label,picture,Muse Video 2,1,1,1,0,3
+8,The label,picture,MiniMax H3,1,1,1,0,3
+8,The label,picture,Grok Imagine 1.5,1,1,1,1,4
+8,The label,picture,Gemini Omni Flash 1.2,0,0,1,1,2
+8,The label,picture,LTX-2.5,0,1,1,0,2
+9,The cup trick,picture,Seedance 2.6,1,1,1,2,5
+9,The cup trick,picture,HappyWan,1,1,1,1,4
+9,The cup trick,picture,Kling 4.5 Preview,1,1,1,1,4
+9,The cup trick,picture,Muse Video 2,1,1,1,2,5
+9,The cup trick,picture,MiniMax H3,1,0,1,1,3
+9,The cup trick,picture,Grok Imagine 1.5,1,0,1,1,3
+9,The cup trick,picture,Gemini Omni Flash 1.2,1,0,1,0,2
+9,The cup trick,picture,LTX-2.5,0,0,1,0,1
+10,The puzzle cube,picture,Seedance 2.6,1,1,1,1,4
+10,The puzzle cube,picture,HappyWan,1,1,1,2,5
+10,The puzzle cube,picture,Kling 4.5 Preview,1,1,1,2,5
+10,The puzzle cube,picture,Muse Video 2,1,1,1,1,4
+10,The puzzle cube,picture,MiniMax H3,0,1,0,1,2
+10,The puzzle cube,picture,Grok Imagine 1.5,0,1,0,1,2
+10,The puzzle cube,picture,Gemini Omni Flash 1.2,0,1,0,0,1
+10,The puzzle cube,picture,LTX-2.5,0,0,1,0,1
